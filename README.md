@@ -39,7 +39,7 @@ Every formula and cask in this repository is written by the release workflow of 
 
 ## Author Information
 
-This module is maintained by the contributors listed on [GitHub](https://github.com/fd1x/homebrew-tap/graphs/contributors).
+This repository is maintained by the contributors listed on [GitHub](https://github.com/fd1x/homebrew-tap/graphs/contributors).
 
 ## License
 
